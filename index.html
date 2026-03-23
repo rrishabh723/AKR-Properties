@@ -1,802 +1,1094 @@
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AKR Properties | Premium Real Estate & Construction in Deoghar, Jharkhand</title>
-<meta name="description" content="AKR Properties - Leading real estate developer in Deoghar, Dumka, and Santhal Pargana. Premium residential projects, luxury villas, and plots with 15+ years of excellence.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AKR Properties | Premium Real Estate & Construction in Deoghar, Jharkhand</title>
+    <meta name="description" content="AKR Properties builds premium homes, villas, and commercial spaces in Deoghar, Dumka, and Jharkhand. RERA approved, timely delivery, and quality construction.">
+    <meta name="keywords" content="Real Estate Deoghar, Construction Company Jharkhand, Buy Property Dumka, AKR Properties, Premium Villas Deoghar">
+    
+    <!-- Google Fonts: Poppins for headings, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-<link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
-<link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
-<link href="[https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;600;700&display=swap](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;600;700&display=swap)" rel="stylesheet">
-
-<script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
-
-<script src="[https://unpkg.com/lucide@latest](https://unpkg.com/lucide@latest)"></script>
-
-<script>
-    tailwind.config = {
-        darkMode: 'class',
-        theme: {
-            extend: {
-                colors: {
-                    brand: {
-                        teal: '#003B3F',
-                        gold: '#D4A017',
-                        beige: '#F5F0E6',
-                        dark: '#0A1112',
-                    }
-                },
-                fontFamily: {
-                    sans: ['Inter', 'sans-serif'],
-                    display: ['Poppins', 'sans-serif'],
-                },
-                animation: {
-                    'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
-                    'slide-in-right': 'slideInRight 0.5s ease-out forwards',
-                },
-                keyframes: {
-                    fadeInUp: {
-                        '0%': { opacity: '0', transform: 'translateY(30px)' },
-                        '100%': { opacity: '1', transform: 'translateY(0)' },
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            teal: '#003B3F',
+                            tealLight: '#005459',
+                            gold: '#D4A017',
+                            goldHover: '#B88A14',
+                            beige: '#F5F0E6',
+                            dark: '#121212',
+                            darkCard: '#1E1E1E'
+                        }
                     },
-                    slideInRight: {
-                        '0%': { transform: 'translateX(100%)' },
-                        '100%': { transform: 'translateX(0)' },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(0,0,0,0.08)',
+                        'gold': '0 4px 14px 0 rgba(212, 160, 23, 0.39)',
                     }
                 }
             }
         }
-    }
-</script>
+    </script>
 
-<style>
-    .glass-header {
-        background: rgba(255, 255, 255, 0.8);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-    }
-    .dark .glass-header {
-        background: rgba(10, 17, 18, 0.8);
-    }
-    .reveal {
-        opacity: 0;
-        transform: translateY(30px);
-        transition: all 0.8s ease-out;
-    }
-    .reveal.active {
-        opacity: 1;
-        transform: translateY(0);
-    }
-    .hero-gradient {
-        background: linear-gradient(to bottom, rgba(0, 59, 63, 0.7), rgba(0, 59, 63, 0.3));
-    }
-    .nav-link {
-        position: relative;
-    }
-    .nav-link::after {
-        content: '';
-        position: absolute;
-        width: 0;
-        height: 2px;
-        bottom: -4px;
-        left: 0;
-        background-color: #D4A017;
-        transition: width 0.3s ease;
-    }
-    .nav-link:hover::after {
-        width: 100%;
-    }
-    .property-card:hover img {
-        transform: scale(1.1);
-    }
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: #f1f1f1; }
-    ::-webkit-scrollbar-thumb { background: #003B3F; border-radius: 10px; }
-    
-    .whatsapp-float {
-        box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
-    }
-</style>
-</head>
-<body class="bg-white dark:bg-brand-dark text-slate-800 dark:text-slate-100 font-sans transition-colors duration-300">
-
-<header id="header" class="fixed top-0 w-full z-50 transition-all duration-300 py-4">
-    <nav class="container mx-auto px-6 flex justify-between items-center">
-        <div class="flex items-center space-x-2">
-            <div class="text-brand-gold">
-                <i data-lucide="building-2" class="w-8 h-8"></i>
-            </div>
-            <div class="leading-none">
-                <span class="text-2xl font-bold font-display tracking-tight text-brand-teal dark:text-white">AKR</span>
-                <span class="block text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-gold">Properties</span>
-            </div>
-        </div>
-
-        <div class="hidden lg:flex items-center space-x-8">
-            <a href="#home" class="nav-link font-medium text-sm uppercase tracking-wide">Home</a>
-            <a href="#about" class="nav-link font-medium text-sm uppercase tracking-wide">About</a>
-            <a href="#services" class="nav-link font-medium text-sm uppercase tracking-wide">Services</a>
-            <a href="#projects" class="nav-link font-medium text-sm uppercase tracking-wide">Projects</a>
-            <a href="#blog" class="nav-link font-medium text-sm uppercase tracking-wide">Blog</a>
-            <a href="#contact" class="nav-link font-medium text-sm uppercase tracking-wide">Contact</a>
-        </div>
-
-        <div class="flex items-center space-x-4">
-            <button id="theme-toggle" class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
-                <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
-                <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
-            </button>
-            <a href="#contact" class="hidden md:block bg-brand-gold hover:bg-opacity-90 text-white px-6 py-2.5 rounded-full text-sm font-semibold shadow-lg transition-all transform hover:-translate-y-0.5">
-                Book Free Site Visit
-            </a>
-            <button id="mobile-menu-btn" class="lg:hidden p-2">
-                <i data-lucide="menu" class="w-6 h-6"></i>
-            </button>
-        </div>
-    </nav>
-</header>
-
-<div id="mobile-menu" class="fixed inset-0 z-[60] bg-brand-teal text-white translate-x-full transition-transform duration-500 lg:hidden">
-    <div class="p-6 flex justify-between items-center border-b border-white/10">
-        <span class="text-xl font-bold">AKR Properties</span>
-        <button id="close-menu" class="p-2"><i data-lucide="x" class="w-8 h-8"></i></button>
-    </div>
-    <div class="flex flex-col items-center justify-center space-y-8 h-full -mt-20">
-        <a href="#home" class="text-2xl font-semibold mobile-link">Home</a>
-        <a href="#about" class="text-2xl font-semibold mobile-link">About Us</a>
-        <a href="#services" class="text-2xl font-semibold mobile-link">Services</a>
-        <a href="#projects" class="text-2xl font-semibold mobile-link">Projects</a>
-        <a href="#blog" class="text-2xl font-semibold mobile-link">Blog</a>
-        <a href="#contact" class="text-2xl font-semibold mobile-link">Contact</a>
-        <a href="#contact" class="bg-brand-gold text-white px-8 py-4 rounded-full font-bold">Book Site Visit</a>
-    </div>
-</div>
-
-<section id="home" class="relative h-screen flex items-center overflow-hidden">
-    <div class="absolute inset-0 z-0">
-        <img src="[https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2000](https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2000)" alt="Luxury Home Jharkhand" class="w-full h-full object-cover">
-        <div class="absolute inset-0 hero-gradient"></div>
-    </div>
-
-    <div class="container mx-auto px-6 relative z-10">
-        <div class="max-w-3xl">
-            <span class="inline-block px-4 py-1.5 mb-6 rounded-full bg-brand-gold/20 border border-brand-gold/30 text-brand-gold font-semibold text-sm backdrop-blur-md animate-fade-in-up">
-                The #1 Developer in Santhal Pargana
-            </span>
-            <h1 class="text-5xl md:text-7xl font-display font-bold text-white leading-tight mb-6 animate-fade-in-up" style="animation-delay: 0.2s">
-                Building Dreams in <span class="text-brand-gold">Deoghar</span> & Jharkhand
-            </h1>
-            <p class="text-lg md:text-xl text-slate-200 mb-10 leading-relaxed animate-fade-in-up" style="animation-delay: 0.4s">
-                Premium Homes • Quality Construction • Timely Delivery. Discover luxury living in Deoghar, Dumka, Madhupur & surrounding regions.
-            </p>
-            <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6 animate-fade-in-up" style="animation-delay: 0.6s">
-                <a href="#projects" class="bg-brand-gold hover:bg-yellow-600 text-white px-8 py-4 rounded-lg font-bold text-center transition-all shadow-xl flex items-center justify-center">
-                    Explore Projects <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
-                </a>
-                <a href="#contact" class="bg-white/10 hover:bg-white/20 text-white border border-white/30 backdrop-blur-md px-8 py-4 rounded-lg font-bold text-center transition-all">
-                    Book Site Visit
-                </a>
-            </div>
-
-            <div class="mt-16 grid grid-cols-2 md:grid-cols-3 gap-6 animate-fade-in-up" style="animation-delay: 0.8s">
-                <div class="text-white border-l-2 border-brand-gold pl-4">
-                    <div class="text-2xl font-bold">15+ Years</div>
-                    <div class="text-sm text-slate-300">Local Experience</div>
-                </div>
-                <div class="text-white border-l-2 border-brand-gold pl-4">
-                    <div class="text-2xl font-bold">40+ Projects</div>
-                    <div class="text-sm text-slate-300">Successfully Delivered</div>
-                </div>
-                <div class="hidden md:block text-white border-l-2 border-brand-gold pl-4">
-                    <div class="text-2xl font-bold">800+ Families</div>
-                    <div class="text-sm text-slate-300">Happy in Jharkhand</div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="about" class="py-24 bg-brand-beige dark:bg-brand-dark/50">
-    <div class="container mx-auto px-6">
-        <div class="flex flex-col lg:flex-row items-center gap-16">
-            <div class="lg:w-1/2 reveal">
-                <div class="relative">
-                    <img src="[https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&q=80&w=800](https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&q=80&w=800)" alt="Construction Site" class="rounded-2xl shadow-2xl">
-                    <div class="absolute -bottom-8 -right-8 bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-xl hidden md:block">
-                        <div class="text-brand-gold font-bold text-4xl mb-1">RERA</div>
-                        <div class="text-xs uppercase tracking-widest font-semibold opacity-70">Approved Projects Only</div>
-                    </div>
-                </div>
-            </div>
-            <div class="lg:w-1/2 reveal" style="transition-delay: 0.2s">
-                <h2 class="text-brand-gold font-bold uppercase tracking-widest text-sm mb-4">Our Legacy</h2>
-                <h3 class="text-4xl font-display font-bold mb-6 text-brand-teal dark:text-white">Deep Roots in the Holy Land of Deoghar</h3>
-                <p class="text-lg text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">
-                    For over 15 years, AKR Properties has been at the forefront of urban transformation in Deoghar. We don't just build structures; we build communities that reflect the spiritual and modern aspirations of Jharkhand.
-                </p>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-                    <div class="flex items-start space-x-3">
-                        <div class="bg-brand-gold/10 p-2 rounded-lg text-brand-gold">
-                            <i data-lucide="check-circle-2" class="w-5 h-5"></i>
-                        </div>
-                        <p class="font-medium">100% Legal Transparency</p>
-                    </div>
-                    <div class="flex items-start space-x-3">
-                        <div class="bg-brand-gold/10 p-2 rounded-lg text-brand-gold">
-                            <i data-lucide="check-circle-2" class="w-5 h-5"></i>
-                        </div>
-                        <p class="font-medium">Eco-friendly Designs</p>
-                    </div>
-                    <div class="flex items-start space-x-3">
-                        <div class="bg-brand-gold/10 p-2 rounded-lg text-brand-gold">
-                            <i data-lucide="check-circle-2" class="w-5 h-5"></i>
-                        </div>
-                        <p class="font-medium">Vastu Compliant Homes</p>
-                    </div>
-                    <div class="flex items-start space-x-3">
-                        <div class="bg-brand-gold/10 p-2 rounded-lg text-brand-gold">
-                            <i data-lucide="check-circle-2" class="w-5 h-5"></i>
-                        </div>
-                        <p class="font-medium">Timely Handover Promise</p>
-                    </div>
-                </div>
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 py-8 border-y border-slate-200 dark:border-slate-700">
-                    <div class="text-center">
-                        <div class="text-3xl font-bold text-brand-teal dark:text-brand-gold counter" data-target="40">0</div>
-                        <div class="text-xs font-semibold opacity-60 uppercase mt-1">Projects</div>
-                    </div>
-                    <div class="text-center">
-                        <div class="text-3xl font-bold text-brand-teal dark:text-brand-gold counter" data-target="850">0</div>
-                        <div class="text-xs font-semibold opacity-60 uppercase mt-1">Families</div>
-                    </div>
-                    <div class="text-center">
-                        <div class="text-3xl font-bold text-brand-teal dark:text-brand-gold counter" data-target="12">0</div>
-                        <div class="text-xs font-semibold opacity-60 uppercase mt-1">Awards</div>
-                    </div>
-                    <div class="text-center">
-                        <div class="text-3xl font-bold text-brand-teal dark:text-brand-gold counter" data-target="5">0</div>
-                        <div class="text-xs font-semibold opacity-60 uppercase mt-1">Cities</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="services" class="py-24">
-    <div class="container mx-auto px-6">
-        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-            <h2 class="text-brand-gold font-bold uppercase tracking-widest text-sm mb-4">Expertise</h2>
-            <h3 class="text-4xl font-display font-bold text-brand-teal dark:text-white mb-4">Holistic Real Estate Solutions</h3>
-            <p class="text-slate-600 dark:text-slate-400">From concept to completion, we provide end-to-end services tailored for the Jharkhand landscape.</p>
-        </div>
-
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-700 hover:border-brand-gold transition-all group reveal">
-                <div class="w-14 h-14 bg-brand-teal text-white rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
-                    <i data-lucide="home" class="w-8 h-8"></i>
-                </div>
-                <h4 class="text-xl font-bold mb-4">Residential Villas & Apts</h4>
-                <p class="text-slate-600 dark:text-slate-400 mb-6">Modern living spaces featuring premium amenities and temple-view balconies in Deoghar.</p>
-                <button class="text-brand-gold font-bold flex items-center group-hover:translate-x-2 transition-transform">Know More <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></button>
-            </div>
-
-            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-700 hover:border-brand-gold transition-all group reveal" style="transition-delay: 0.1s">
-                <div class="w-14 h-14 bg-brand-teal text-white rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
-                    <i data-lucide="map" class="w-8 h-8"></i>
-                </div>
-                <h4 class="text-xl font-bold mb-4">Plots & Townships</h4>
-                <p class="text-slate-600 dark:text-slate-400 mb-6">Secured gated communities and premium investment plots in emerging areas like Dumka road.</p>
-                <button class="text-brand-gold font-bold flex items-center group-hover:translate-x-2 transition-transform">Know More <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></button>
-            </div>
-
-            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-700 hover:border-brand-gold transition-all group reveal" style="transition-delay: 0.2s">
-                <div class="w-14 h-14 bg-brand-teal text-white rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
-                    <i data-lucide="hammer" class="w-8 h-8"></i>
-                </div>
-                <h4 class="text-xl font-bold mb-4">Turnkey Construction</h4>
-                <p class="text-slate-600 dark:text-slate-400 mb-6">End-to-end building solutions for your own land, from architectural plan to final paint.</p>
-                <button class="text-brand-gold font-bold flex items-center group-hover:translate-x-2 transition-transform">Know More <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></button>
-            </div>
-
-            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-700 hover:border-brand-gold transition-all group reveal" style="transition-delay: 0.3s">
-                <div class="w-14 h-14 bg-brand-teal text-white rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
-                    <i data-lucide="briefcase" class="w-8 h-8"></i>
-                </div>
-                <h4 class="text-xl font-bold mb-4">Commercial Spaces</h4>
-                <p class="text-slate-600 dark:text-slate-400 mb-6">Strategic retail and office spaces designed for maximum visibility and footfall.</p>
-                <button class="text-brand-gold font-bold flex items-center group-hover:translate-x-2 transition-transform">Know More <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></button>
-            </div>
-
-            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-700 hover:border-brand-gold transition-all group reveal" style="transition-delay: 0.4s">
-                <div class="w-14 h-14 bg-brand-teal text-white rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
-                    <i data-lucide="palette" class="w-8 h-8"></i>
-                </div>
-                <h4 class="text-xl font-bold mb-4">Interior Design</h4>
-                <p class="text-slate-600 dark:text-slate-400 mb-6">Expert interior solutions to turn your house into a personalized home of your dreams.</p>
-                <button class="text-brand-gold font-bold flex items-center group-hover:translate-x-2 transition-transform">Know More <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></button>
-            </div>
-
-            <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-700 hover:border-brand-gold transition-all group reveal" style="transition-delay: 0.5s">
-                <div class="w-14 h-14 bg-brand-teal text-white rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
-                    <i data-lucide="shield-check" class="w-8 h-8"></i>
-                </div>
-                <h4 class="text-xl font-bold mb-4">Legal Advisory</h4>
-                <p class="text-slate-600 dark:text-slate-400 mb-6">Hassle-free documentation, title checks, and RERA registration assistance.</p>
-                <button class="text-brand-gold font-bold flex items-center group-hover:translate-x-2 transition-transform">Know More <i data-lucide="chevron-right" class="ml-1 w-4 h-4"></i></button>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="projects" class="py-24 bg-brand-teal text-white overflow-hidden">
-    <div class="container mx-auto px-6">
-        <div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
-            <div class="max-w-xl">
-                <h2 class="text-brand-gold font-bold uppercase tracking-widest text-sm mb-4">Portfolio</h2>
-                <h3 class="text-4xl font-display font-bold">Landmark Creations</h3>
-                <p class="text-slate-300 mt-4">Witness the excellence of AKR Properties across the Santhal Pargana region.</p>
-            </div>
-            <div class="mt-8 md:mt-0 flex space-x-4">
-                <button class="p-3 border border-white/20 rounded-full hover:bg-brand-gold hover:border-brand-gold transition-all"><i data-lucide="arrow-left"></i></button>
-                <button class="p-3 border border-white/20 rounded-full hover:bg-brand-gold hover:border-brand-gold transition-all"><i data-lucide="arrow-right"></i></button>
-            </div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="group relative overflow-hidden rounded-2xl reveal h-[450px]">
-                <img src="[https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=800](https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=800)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Baidyanath Heights">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent p-8 flex flex-col justify-end">
-                    <span class="bg-brand-gold text-white text-[10px] font-bold px-3 py-1 rounded-full w-fit mb-3 uppercase">Ready to Move</span>
-                    <h4 class="text-2xl font-bold mb-1">Baidyanath Heights</h4>
-                    <p class="text-sm text-slate-300 mb-4"><i data-lucide="map-pin" class="inline w-3 h-3 mr-1"></i> Castairs Town, Deoghar</p>
-                    <div class="flex justify-between items-center pt-4 border-t border-white/20">
-                        <span class="text-brand-gold font-bold">Starting ₹45L*</span>
-                        <button class="text-white text-sm font-semibold underline underline-offset-4">Details</button>
-                    </div>
-                </div>
-            </div>
-            <div class="group relative overflow-hidden rounded-2xl reveal h-[450px]" style="transition-delay: 0.1s">
-                <img src="[https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800](https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="AKR Residency">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent p-8 flex flex-col justify-end">
-                    <span class="bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-full w-fit mb-3 uppercase">Under Construction</span>
-                    <h4 class="text-2xl font-bold mb-1">AKR Residency</h4>
-                    <p class="text-sm text-slate-300 mb-4"><i data-lucide="map-pin" class="inline w-3 h-3 mr-1"></i> Williams Town, Deoghar</p>
-                    <div class="flex justify-between items-center pt-4 border-t border-white/20">
-                        <span class="text-brand-gold font-bold">Starting ₹32L*</span>
-                        <button class="text-white text-sm font-semibold underline underline-offset-4">Details</button>
-                    </div>
-                </div>
-            </div>
-            <div class="group relative overflow-hidden rounded-2xl reveal h-[450px]" style="transition-delay: 0.2s">
-                <img src="[https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=800](https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=800)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Santhal Enclave">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent p-8 flex flex-col justify-end">
-                    <span class="bg-brand-gold text-white text-[10px] font-bold px-3 py-1 rounded-full w-fit mb-3 uppercase">Ready to Move</span>
-                    <h4 class="text-2xl font-bold mb-1">Santhal Enclave</h4>
-                    <p class="text-sm text-slate-300 mb-4"><i data-lucide="map-pin" class="inline w-3 h-3 mr-1"></i> Dumka Main Road</p>
-                    <div class="flex justify-between items-center pt-4 border-t border-white/20">
-                        <span class="text-brand-gold font-bold">Starting ₹28L*</span>
-                        <button class="text-white text-sm font-semibold underline underline-offset-4">Details</button>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <style>
+        /* Custom Styles & Animations */
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-heading { font-family: 'Poppins', sans-serif; }
         
-        <div class="mt-12 text-center">
-            <button class="border-2 border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-white px-10 py-3 rounded-full font-bold transition-all">View All 40+ Projects</button>
-        </div>
-    </div>
-</section>
-
-<section class="py-24 bg-white dark:bg-brand-dark">
-    <div class="container mx-auto px-6">
-        <div class="grid lg:grid-cols-2 gap-16 items-center">
-            <div class="reveal">
-                <h2 class="text-brand-gold font-bold uppercase tracking-widest text-sm mb-4">Why Choose Us</h2>
-                <h3 class="text-4xl font-display font-bold text-brand-teal dark:text-white mb-8">Committed to Quality, Built on Trust</h3>
-                <div class="space-y-6">
-                    <div class="flex items-start space-x-4">
-                        <div class="mt-1 p-3 bg-brand-gold/10 text-brand-gold rounded-full">
-                            <i data-lucide="shield-check" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <h4 class="text-xl font-bold mb-1">RERA Approved Projects</h4>
-                            <p class="text-slate-600 dark:text-slate-400">Total compliance with Jharkhand RERA guidelines ensures your peace of mind and legal security.</p>
-                        </div>
-                    </div>
-                    <div class="flex items-start space-x-4">
-                        <div class="mt-1 p-3 bg-brand-gold/10 text-brand-gold rounded-full">
-                            <i data-lucide="clock" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <h4 class="text-xl font-bold mb-1">100% On-Time Delivery</h4>
-                            <p class="text-slate-600 dark:text-slate-400">We respect your timelines. Our project management ensures handover on the promised date.</p>
-                        </div>
-                    </div>
-                    <div class="flex items-start space-x-4">
-                        <div class="mt-1 p-3 bg-brand-gold/10 text-brand-gold rounded-full">
-                            <i data-lucide="leaf" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <h4 class="text-xl font-bold mb-1">Sustainable Construction</h4>
-                            <p class="text-slate-600 dark:text-slate-400">Incorporating rainwater harvesting and energy-efficient designs for a greener Jharkhand.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="reveal relative" style="transition-delay: 0.2s">
-                <div class="rounded-3xl overflow-hidden shadow-2xl">
-                    <img src="[https://images.unsplash.com/photo-1590608897129-79da98d15969?auto=format&fit=crop&q=80&w=800](https://images.unsplash.com/photo-1590608897129-79da98d15969?auto=format&fit=crop&q=80&w=800)" alt="Modern Building Detail">
-                </div>
-                <div class="absolute -top-10 -left-10 bg-brand-gold p-8 rounded-2xl text-white hidden md:block">
-                    <div class="text-5xl font-bold">15+</div>
-                    <div class="font-semibold uppercase tracking-widest text-xs">Years of Trust</div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="blog" class="py-24 bg-slate-50 dark:bg-slate-900/50">
-    <div class="container mx-auto px-6">
-        <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-            <h2 class="text-brand-gold font-bold uppercase tracking-widest text-sm mb-4">Insights</h2>
-            <h3 class="text-4xl font-display font-bold text-brand-teal dark:text-white mb-4">Real Estate News from Deoghar</h3>
-            <p class="text-slate-600 dark:text-slate-400">Stay updated with the latest trends and buying guides in the Santhal Pargana region.</p>
-        </div>
-
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all reveal">
-                <img src="[https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=600](https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=600)" alt="Deoghar Market" class="w-full h-48 object-cover">
-                <div class="p-6">
-                    <span class="text-[10px] font-bold uppercase tracking-widest text-brand-gold">Market Trends</span>
-                    <h4 class="font-bold text-lg mt-2 mb-3 leading-snug">Deoghar Real Estate Boom 2026: Why Now is Best</h4>
-                    <p class="text-sm text-slate-500 dark:text-slate-400 line-clamp-3 mb-4">The upcoming airport expansion and new industrial corridors are making Deoghar the hottest investment hub in Jharkhand...</p>
-                    <div class="flex items-center justify-between mt-auto border-t border-slate-100 dark:border-slate-700 pt-4">
-                        <span class="text-xs opacity-60">5 min read</span>
-                        <a href="#" class="text-brand-teal dark:text-brand-gold font-bold text-sm">Read More</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all reveal" style="transition-delay: 0.1s">
-                <img src="[https://images.unsplash.com/photo-1582408921715-18e7806367c1?auto=format&fit=crop&q=80&w=600](https://images.unsplash.com/photo-1582408921715-18e7806367c1?auto=format&fit=crop&q=80&w=600)" alt="Investment Guide" class="w-full h-48 object-cover">
-                <div class="p-6">
-                    <span class="text-[10px] font-bold uppercase tracking-widest text-brand-gold">Buyer's Guide</span>
-                    <h4 class="font-bold text-lg mt-2 mb-3 leading-snug">Top 5 Reasons to Buy Property in Nearby Areas</h4>
-                    <p class="text-sm text-slate-500 dark:text-slate-400 line-clamp-3 mb-4">Exploring the growth potential of Madhupur and Dumka for long-term real estate appreciation and residential bliss...</p>
-                    <div class="flex items-center justify-between mt-auto border-t border-slate-100 dark:border-slate-700 pt-4">
-                        <span class="text-xs opacity-60">4 min read</span>
-                        <a href="#" class="text-brand-teal dark:text-brand-gold font-bold text-sm">Read More</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all reveal" style="transition-delay: 0.2s">
-                <img src="[https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=600](https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=600)" alt="Construction Tips" class="w-full h-48 object-cover">
-                <div class="p-6">
-                    <span class="text-[10px] font-bold uppercase tracking-widest text-brand-gold">Expert Tips</span>
-                    <h4 class="font-bold text-lg mt-2 mb-3 leading-snug">Smart Construction Tips for Your Dream Home</h4>
-                    <p class="text-sm text-slate-500 dark:text-slate-400 line-clamp-3 mb-4">How to choose the right materials and architecture that suits the unique climate and terrain of Santhal Pargana region...</p>
-                    <div class="flex items-center justify-between mt-auto border-t border-slate-100 dark:border-slate-700 pt-4">
-                        <span class="text-xs opacity-60">6 min read</span>
-                        <a href="#" class="text-brand-teal dark:text-brand-gold font-bold text-sm">Read More</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all reveal" style="transition-delay: 0.3s">
-                <img src="[https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600](https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600)" alt="AKR Story" class="w-full h-48 object-cover">
-                <div class="p-6">
-                    <span class="text-[10px] font-bold uppercase tracking-widest text-brand-gold">Company News</span>
-                    <h4 class="font-bold text-lg mt-2 mb-3 leading-snug">How AKR Properties is Transforming Deoghar</h4>
-                    <p class="text-sm text-slate-500 dark:text-slate-400 line-clamp-3 mb-4">A deep dive into our mission of bringing premium, metro-city standard living to the heart of Jharkhand's spiritual capital...</p>
-                    <div class="flex items-center justify-between mt-auto border-t border-slate-100 dark:border-slate-700 pt-4">
-                        <span class="text-xs opacity-60">3 min read</span>
-                        <a href="#" class="text-brand-teal dark:text-brand-gold font-bold text-sm">Read More</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="py-24 overflow-hidden">
-    <div class="container mx-auto px-6">
-        <h2 class="text-center text-3xl font-display font-bold mb-16 reveal">Voices of Our Happy Residents</h2>
-        <div class="flex flex-nowrap space-x-8 animate-scroll hover:[animation-play-state:paused] py-4">
-            <div class="min-w-[350px] bg-brand-beige dark:bg-slate-800 p-8 rounded-2xl reveal">
-                <div class="flex text-brand-gold mb-4">
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                </div>
-                <p class="text-slate-600 dark:text-slate-300 italic mb-6 leading-relaxed">"AKR Properties delivered exactly what they promised. My 3BHK in Castairs Town is built with exceptional quality. Highly recommend them for anyone in Deoghar!"</p>
-                <div class="flex items-center space-x-4">
-                    <div class="w-12 h-12 rounded-full bg-brand-teal flex items-center justify-center text-white font-bold">RK</div>
-                    <div>
-                        <div class="font-bold">Rajesh Kumar</div>
-                        <div class="text-xs opacity-60">Business Owner, Deoghar</div>
-                    </div>
-                </div>
-            </div>
-            <div class="min-w-[350px] bg-brand-beige dark:bg-slate-800 p-8 rounded-2xl reveal">
-                <div class="flex text-brand-gold mb-4">
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                </div>
-                <p class="text-slate-600 dark:text-slate-300 italic mb-6 leading-relaxed">"Being an NRI, I was worried about property buying in Dumka. AKR made the process so transparent and easy. Trustworthy team."</p>
-                <div class="flex items-center space-x-4">
-                    <div class="w-12 h-12 rounded-full bg-brand-teal flex items-center justify-center text-white font-bold">AS</div>
-                    <div>
-                        <div class="font-bold">Anjali Singh</div>
-                        <div class="text-xs opacity-60">Tech Professional, London/Dumka</div>
-                    </div>
-                </div>
-            </div>
-            <div class="min-w-[350px] bg-brand-beige dark:bg-slate-800 p-8 rounded-2xl reveal">
-                <div class="flex text-brand-gold mb-4">
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-                </div>
-                <p class="text-slate-600 dark:text-slate-300 italic mb-6 leading-relaxed">"Best construction quality in the region. They use high-grade materials and the finishing is top-notch. Very happy with my investment."</p>
-                <div class="flex items-center space-x-4">
-                    <div class="w-12 h-12 rounded-full bg-brand-teal flex items-center justify-center text-white font-bold">MB</div>
-                    <div>
-                        <div class="font-bold">Manoj Burnwal</div>
-                        <div class="text-xs opacity-60">Govt. Employee, Madhupur</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="contact" class="py-24 bg-white dark:bg-brand-dark">
-    <div class="container mx-auto px-6">
-        <div class="bg-brand-teal rounded-[3rem] overflow-hidden shadow-2xl flex flex-col lg:flex-row">
-            <div class="lg:w-1/2 p-8 lg:p-16 text-white">
-                <h3 class="text-4xl font-display font-bold mb-6">Let's Discuss Your Dream Home</h3>
-                <p class="text-slate-300 mb-10">Fill out the form and our property expert will get back to you within 24 hours.</p>
-                
-                <form id="contactForm" class="space-y-6">
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-sm font-medium mb-2">Full Name</label>
-                            <input type="text" required class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-gold transition-all" placeholder="John Doe">
-                        </div>
-                        <div>
-                            <label class="block text-sm font-medium mb-2">Phone Number</label>
-                            <input type="tel" required class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-gold transition-all" placeholder="+91 00000 00000">
-                        </div>
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium mb-2">Interested In</label>
-                        <select class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-gold transition-all appearance-none">
-                            <option class="text-brand-teal">Luxury Apartment</option>
-                            <option class="text-brand-teal">Residential Villa</option>
-                            <option class="text-brand-teal">Commercial Plot</option>
-                            <option class="text-brand-teal">Construction Service</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium mb-2">Message</label>
-                        <textarea rows="4" class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-gold transition-all" placeholder="Tell us about your requirements..."></textarea>
-                    </div>
-                    <button type="submit" class="w-full bg-brand-gold hover:bg-yellow-600 text-white font-bold py-4 rounded-lg shadow-lg transition-all transform hover:-translate-y-1">Send Enquiry Now</button>
-                </form>
-            </div>
-
-            <div class="lg:w-1/2 bg-brand-beige dark:bg-slate-800 p-8 lg:p-16">
-                <div class="space-y-8">
-                    <div>
-                        <h4 class="text-brand-teal dark:text-brand-gold font-bold text-xl mb-4">Visit Our Office</h4>
-                        <div class="flex items-start space-x-4">
-                            <i data-lucide="map-pin" class="text-brand-gold w-6 h-6 mt-1"></i>
-                            <p class="text-lg opacity-80">12/A, Station Road, Near Tower Chowk,<br>Deoghar, Jharkhand - 814112</p>
-                        </div>
-                    </div>
-                    <div>
-                        <h4 class="text-brand-teal dark:text-brand-gold font-bold text-xl mb-4">Quick Contact</h4>
-                        <div class="space-y-4">
-                            <div class="flex items-center space-x-4">
-                                <i data-lucide="phone" class="text-brand-gold w-6 h-6"></i>
-                                <p class="text-lg opacity-80">+91 98765 43210</p>
-                            </div>
-                            <div class="flex items-center space-x-4">
-                                <i data-lucide="mail" class="text-brand-gold w-6 h-6"></i>
-                                <p class="text-lg opacity-80">info@akrproperties.com</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="rounded-2xl overflow-hidden h-64 shadow-inner border border-slate-200">
-                        <div class="w-full h-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center relative">
-                            <span class="absolute text-slate-400 font-semibold italic">Interactive Map Placeholder</span>
-                            <iframe src="[https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3623.593648625906!2d86.6946026!3d24.4925761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f116548628b031%3A0xc31245089304192a!2sDeoghar%2C%20Jharkhand!5e0!3m2!1sen!2sin!4v1690000000000](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3623.593648625906!2d86.6946026!3d24.4925761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f116548628b031%3A0xc31245089304192a!2sDeoghar%2C%20Jharkhand!5e0!3m2!1sen!2sin!4v1690000000000)" class="w-full h-full border-0 grayscale hover:grayscale-0 transition-all duration-500" allowfullscreen="" loading="lazy"></iframe>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<footer class="bg-brand-teal text-white pt-20 pb-10">
-    <div class="container mx-auto px-6">
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
-            <div>
-                <div class="flex items-center space-x-2 mb-6">
-                    <i data-lucide="building-2" class="text-brand-gold w-8 h-8"></i>
-                    <span class="text-2xl font-bold font-display tracking-tight">AKR <span class="text-brand-gold">PROPERTIES</span></span>
-                </div>
-                <p class="text-slate-400 leading-relaxed mb-6">
-                    The gold standard in Jharkhand's real estate. Delivering luxury, quality, and trust since 2011.
-                </p>
-                <div class="flex space-x-4">
-                    <a href="#" class="p-2 border border-white/10 rounded-full hover:bg-brand-gold transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
-                    <a href="#" class="p-2 border border-white/10 rounded-full hover:bg-brand-gold transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
-                    <a href="#" class="p-2 border border-white/10 rounded-full hover:bg-brand-gold transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
-                    <a href="#" class="p-2 border border-white/10 rounded-full hover:bg-brand-gold transition-colors"><i data-lucide="youtube" class="w-5 h-5"></i></a>
-                </div>
-            </div>
-            <div>
-                <h5 class="font-bold text-lg mb-6">Quick Links</h5>
-                <ul class="space-y-4 text-slate-400">
-                    <li><a href="#home" class="hover:text-brand-gold transition-colors">Home</a></li>
-                    <li><a href="#about" class="hover:text-brand-gold transition-colors">About Us</a></li>
-                    <li><a href="#projects" class="hover:text-brand-gold transition-colors">Current Projects</a></li>
-                    <li><a href="#blog" class="hover:text-brand-gold transition-colors">Real Estate Blog</a></li>
-                    <li><a href="#contact" class="hover:text-brand-gold transition-colors">Privacy Policy</a></li>
-                </ul>
-            </div>
-            <div>
-                <h5 class="font-bold text-lg mb-6">Services</h5>
-                <ul class="space-y-4 text-slate-400">
-                    <li>Residential Construction</li>
-                    <li>Luxury Villas</li>
-                    <li>Plot Development</li>
-                    <li>Interior Design</li>
-                    <li>Legal Documentation</li>
-                </ul>
-            </div>
-            <div>
-                <h5 class="font-bold text-lg mb-6">Subscribe</h5>
-                <p class="text-slate-400 mb-4 text-sm">Get the latest property updates and investment opportunities in Deoghar.</p>
-                <form class="flex">
-                    <input type="email" placeholder="Email Address" class="bg-white/5 border border-white/10 rounded-l-lg px-4 py-3 w-full focus:outline-none">
-                    <button class="bg-brand-gold px-4 rounded-r-lg hover:bg-yellow-600 transition-colors"><i data-lucide="send" class="w-5 h-5"></i></button>
-                </form>
-            </div>
-        </div>
-        <div class="border-t border-white/10 pt-10 text-center text-slate-500 text-sm">
-            <p>&copy; 2026 AKR Properties. All Rights Reserved. Designed for Excellence in Jharkhand.</p>
-        </div>
-    </div>
-</footer>
-
-<a href="[https://wa.me/919876543210](https://wa.me/919876543210)" target="_blank" class="whatsapp-float fixed bottom-8 right-8 bg-[#25D366] text-white p-4 rounded-full z-50 transition-transform hover:scale-110">
-    <i data-lucide="message-circle" class="w-8 h-8"></i>
-</a>
-
-<button id="backToTop" class="fixed bottom-28 right-8 bg-brand-teal text-white p-3 rounded-full z-50 opacity-0 transition-all hover:bg-brand-gold">
-    <i data-lucide="arrow-up" class="w-6 h-6"></i>
-</button>
-
-<script>
-    // Initialize Lucide Icons
-    lucide.createIcons();
-
-    // Theme Toggle
-    const themeToggle = document.getElementById('theme-toggle');
-    const html = document.documentElement;
-    
-    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-        html.classList.add('dark');
-    }
-
-    themeToggle.addEventListener('click', () => {
-        html.classList.toggle('dark');
-        localStorage.theme = html.classList.contains('dark') ? 'dark' : 'light';
-    });
-
-    // Header Scroll Effect
-    const header = document.getElementById('header');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            header.classList.add('glass-header', 'shadow-lg', 'py-2');
-            header.classList.remove('py-4');
-            document.getElementById('backToTop').classList.add('opacity-100');
-        } else {
-            header.classList.remove('glass-header', 'shadow-lg', 'py-2');
-            header.classList.add('py-4');
-            document.getElementById('backToTop').classList.remove('opacity-100');
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
         }
-    });
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Smooth hover zoom for images */
+        .img-zoom-container { overflow: hidden; }
+        .img-zoom-container img { transition: transform 0.5s ease; }
+        .img-zoom-container:hover img { transform: scale(1.08); }
 
-    // Mobile Menu
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const closeBtn = document.getElementById('close-menu');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const mobileLinks = document.querySelectorAll('.mobile-link');
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #F5F0E6; }
+        .dark ::-webkit-scrollbar-track { background: #121212; }
+        ::-webkit-scrollbar-thumb { background: #003B3F; border-radius: 5px; }
+        .dark ::-webkit-scrollbar-thumb { background: #D4A017; }
+        ::-webkit-scrollbar-thumb:hover { background: #D4A017; }
 
-    menuBtn.addEventListener('click', () => {
-        mobileMenu.classList.remove('translate-x-full');
-    });
+        /* Header transition */
+        #navbar { transition: all 0.3s ease-in-out; }
+        .scrolled-nav { background-color: rgba(255, 255, 255, 0.95) !important; backdrop-filter: blur(10px); box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+        .dark .scrolled-nav { background-color: rgba(18, 18, 18, 0.95) !important; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5); }
 
-    const hideMenu = () => {
-        mobileMenu.classList.add('translate-x-full');
-    };
+        /* Background overlay for Hero */
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 59, 63, 0.7), rgba(0, 59, 63, 0.8)), url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2075&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
 
-    closeBtn.addEventListener('click', hideMenu);
-    mobileLinks.forEach(link => link.addEventListener('click', hideMenu));
+        /* Filter active state */
+        .filter-btn.active { background-color: #D4A017; color: white; border-color: #D4A017; }
+    </style>
+</head>
+<body class="bg-brand-beige text-gray-800 dark:bg-brand-dark dark:text-gray-200 antialiased overflow-x-hidden transition-colors duration-300">
 
-    // Scroll Animations
-    const observerOptions = { threshold: 0.1 };
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-            }
-        });
-    }, observerOptions);
+    <!-- 1. Header/Navbar -->
+    <header id="navbar" class="fixed w-full top-0 z-50 bg-transparent text-white transition-all duration-300 py-4">
+        <div class="container mx-auto px-4 md:px-8 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-2 group">
+                <i class="fa-solid fa-city text-brand-gold text-2xl md:text-3xl transition-transform group-hover:scale-110"></i>
+                <span class="font-heading font-bold text-xl md:text-2xl tracking-wide text-white dark:text-white nav-text">AKR <span class="text-brand-gold">Properties</span></span>
+            </a>
 
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+            <!-- Desktop Menu -->
+            <nav class="hidden lg:flex items-center gap-8 font-medium">
+                <a href="#home" class="hover:text-brand-gold transition-colors nav-link">Home</a>
+                <a href="#about" class="hover:text-brand-gold transition-colors nav-link">About</a>
+                <a href="#services" class="hover:text-brand-gold transition-colors nav-link">Services</a>
+                <a href="#projects" class="hover:text-brand-gold transition-colors nav-link">Projects</a>
+                <a href="#properties" class="hover:text-brand-gold transition-colors nav-link">Properties</a>
+                <a href="#blog" class="hover:text-brand-gold transition-colors nav-link">Blog</a>
+                <a href="#contact" class="hover:text-brand-gold transition-colors nav-link">Contact</a>
+            </nav>
 
-    // Stats Counter
-    const counterObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const counter = entry.target;
-                const target = parseInt(counter.getAttribute('data-target'));
-                let count = 0;
-                const speed = 2000 / target;
+            <!-- Actions (CTA + Dark Mode Toggle) -->
+            <div class="hidden lg:flex items-center gap-5">
+                <button id="theme-toggle" class="text-xl hover:text-brand-gold transition-colors" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon" id="theme-icon"></i>
+                </button>
+                <a href="#contact" class="bg-brand-gold hover:bg-brand-goldHover text-white px-6 py-2.5 rounded-full font-semibold shadow-gold transition-all transform hover:-translate-y-1">
+                    Book Free Site Visit
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="lg:hidden flex items-center gap-4">
+                <button id="theme-toggle-mobile" class="text-xl hover:text-brand-gold transition-colors nav-text text-white">
+                    <i class="fa-solid fa-moon" id="theme-icon-mobile"></i>
+                </button>
+                <button id="mobile-menu-btn" class="text-2xl nav-text text-white focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <div id="mobile-menu" class="fixed inset-0 bg-brand-teal dark:bg-brand-dark z-40 transform translate-x-full transition-transform duration-300 flex flex-col pt-24 px-8 pb-8 h-screen overflow-y-auto">
+            <button id="close-menu-btn" class="absolute top-6 right-6 text-3xl text-white hover:text-brand-gold">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <nav class="flex flex-col gap-6 text-xl text-white font-heading">
+                <a href="#home" class="mobile-link hover:text-brand-gold">Home</a>
+                <a href="#about" class="mobile-link hover:text-brand-gold">About Us</a>
+                <a href="#services" class="mobile-link hover:text-brand-gold">Services</a>
+                <a href="#projects" class="mobile-link hover:text-brand-gold">Featured Projects</a>
+                <a href="#properties" class="mobile-link hover:text-brand-gold">Properties for Sale</a>
+                <a href="#blog" class="mobile-link hover:text-brand-gold">Blog & Insights</a>
+                <a href="#contact" class="mobile-link hover:text-brand-gold">Contact Us</a>
+                <a href="#contact" class="mt-4 bg-brand-gold text-center text-white px-6 py-3 rounded-full font-semibold">Book Free Site Visit</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center hero-bg">
+        <div class="container mx-auto px-4 relative z-10 text-center text-white mt-16">
+            <span class="inline-block py-1 px-3 rounded-full bg-white/20 backdrop-blur-sm text-sm font-semibold tracking-wider uppercase mb-6 reveal">Welcome to AKR Properties</span>
+            <h1 class="text-5xl md:text-7xl font-heading font-bold mb-6 leading-tight reveal" style="transition-delay: 100ms;">
+                Building Dreams in <br> <span class="text-brand-gold">Deoghar & Jharkhand</span>
+            </h1>
+            <p class="text-lg md:text-2xl font-light mb-10 max-w-3xl mx-auto reveal" style="transition-delay: 200ms;">
+                Premium Homes • Quality Construction • Timely Delivery in Deoghar, Dumka & Nearby Areas
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 reveal" style="transition-delay: 300ms;">
+                <a href="#projects" class="bg-brand-teal hover:bg-brand-tealLight border border-brand-teal text-white px-8 py-4 rounded-full font-semibold text-lg transition-all transform hover:scale-105">Explore Projects</a>
+                <a href="#contact" class="bg-brand-gold hover:bg-brand-goldHover text-white px-8 py-4 rounded-full font-semibold text-lg shadow-gold transition-all transform hover:scale-105">Book Site Visit</a>
+            </div>
+        </div>
+
+        <!-- Trust Badges Bar -->
+        <div class="absolute bottom-0 w-full bg-white/10 backdrop-blur-md border-t border-white/20 py-4 hidden md:block reveal" style="transition-delay: 500ms;">
+            <div class="container mx-auto px-4 flex justify-between items-center text-white text-center">
+                <div class="flex-1 border-r border-white/20"><p class="font-heading font-bold text-2xl text-brand-gold">15+</p><p class="text-sm font-light uppercase">Years Experience</p></div>
+                <div class="flex-1 border-r border-white/20"><p class="font-heading font-bold text-2xl text-brand-gold">40+</p><p class="text-sm font-light uppercase">Projects Delivered</p></div>
+                <div class="flex-1 border-r border-white/20"><p class="font-heading font-bold text-2xl text-brand-gold">800+</p><p class="text-sm font-light uppercase">Happy Families</p></div>
+                <div class="flex-1"><p class="font-heading font-bold text-2xl text-brand-gold">100%</p><p class="text-sm font-light uppercase">Jharkhand Focused</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. About Us -->
+    <section id="about" class="py-24 bg-white dark:bg-brand-darkCard transition-colors">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <div class="lg:w-1/2 reveal">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1541883838272-911ec5915d5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Construction in Jharkhand" class="rounded-lg shadow-2xl w-full object-cover h-[500px]">
+                        <div class="absolute -bottom-8 -right-8 bg-brand-gold text-white p-6 rounded-lg shadow-xl hidden md:block">
+                            <p class="text-4xl font-heading font-bold">15+</p>
+                            <p class="font-medium">Years of Trust</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 reveal" style="transition-delay: 200ms;">
+                    <h4 class="text-brand-gold font-semibold tracking-wider uppercase mb-2">About AKR Properties</h4>
+                    <h2 class="text-3xl md:text-5xl font-heading font-bold mb-6 text-brand-teal dark:text-white">Rooted in Deoghar, Building for Tomorrow.</h2>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
+                        Based in the sacred city of Deoghar, AKR Properties is a premier real estate developer and construction company dedicated to transforming the skyline of Jharkhand. With deep local roots, we understand the aspirations of the people of Deoghar, Dumka, Madhupur, and the wider Santhal Pargana region.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
+                        Our mission is to deliver RERA-registered, eco-friendly, and structurally robust homes with absolute transparency and 100% on-time delivery. From luxury villas near Baba Mandir to modern commercial complexes, we build spaces that inspire.
+                    </p>
+                    
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-gold text-xl"></i> <span class="dark:text-gray-300">RERA Registered Projects</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-gold text-xl"></i> <span class="dark:text-gray-300">Eco-Friendly & Sustainable</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-brand-gold text-xl"></i> <span class="dark:text-gray-300">Uncompromising Quality & Transparency</span></li>
+                    </ul>
+
+                    <a href="#contact" class="inline-block border-2 border-brand-teal text-brand-teal dark:border-brand-gold dark:text-brand-gold hover:bg-brand-teal hover:text-white dark:hover:bg-brand-gold dark:hover:text-white px-8 py-3 rounded-full font-semibold transition-colors">Know More About Us</a>
+                </div>
+            </div>
+
+            <!-- Animated Counters -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-24 reveal" id="counters">
+                <div class="text-center p-6 bg-brand-beige dark:bg-brand-dark rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+                    <i class="fa-solid fa-building-circle-check text-4xl text-brand-gold mb-4"></i>
+                    <h3 class="text-4xl font-heading font-bold text-brand-teal dark:text-white mb-2"><span class="counter" data-target="40">0</span>+</h3>
+                    <p class="text-gray-600 dark:text-gray-400 font-medium">Projects Completed</p>
+                </div>
+                <div class="text-center p-6 bg-brand-beige dark:bg-brand-dark rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+                    <i class="fa-solid fa-users text-4xl text-brand-gold mb-4"></i>
+                    <h3 class="text-4xl font-heading font-bold text-brand-teal dark:text-white mb-2"><span class="counter" data-target="800">0</span>+</h3>
+                    <p class="text-gray-600 dark:text-gray-400 font-medium">Happy Clients</p>
+                </div>
+                <div class="text-center p-6 bg-brand-beige dark:bg-brand-dark rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+                    <i class="fa-solid fa-chart-area text-4xl text-brand-gold mb-4"></i>
+                    <h3 class="text-4xl font-heading font-bold text-brand-teal dark:text-white mb-2"><span class="counter" data-target="1500000">0</span></h3>
+                    <p class="text-gray-600 dark:text-gray-400 font-medium">Sq.Ft. Built Area</p>
+                </div>
+                <div class="text-center p-6 bg-brand-beige dark:bg-brand-dark rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+                    <i class="fa-solid fa-map-location-dot text-4xl text-brand-gold mb-4"></i>
+                    <h3 class="text-4xl font-heading font-bold text-brand-teal dark:text-white mb-2"><span class="counter" data-target="12">0</span>+</h3>
+                    <p class="text-gray-600 dark:text-gray-400 font-medium">Locations Served</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Our Services -->
+    <section id="services" class="py-24 bg-brand-beige dark:bg-brand-dark transition-colors">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h4 class="text-brand-gold font-semibold tracking-wider uppercase mb-2">What We Do</h4>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-teal dark:text-white mb-4">Our Premium Services</h2>
+                <p class="text-gray-600 dark:text-gray-400">Comprehensive real estate and construction solutions tailored for the evolving landscape of Deoghar and Jharkhand.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white dark:bg-brand-darkCard p-8 rounded-xl shadow-soft hover:-translate-y-2 transition-transform duration-300 border border-transparent hover:border-brand-gold group reveal">
+                    <div class="w-16 h-16 bg-brand-beige dark:bg-brand-dark rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
+                        <i class="fa-solid fa-house-chimney text-3xl text-brand-teal dark:text-brand-gold group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-brand-teal dark:text-white mb-3">Residential Apartments & Villas</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6 line-clamp-3">Luxurious, Vaastu-compliant homes designed for modern living with premium amenities across prime locations in Deoghar.</p>
+                    <a href="#contact" class="text-brand-gold font-semibold hover:text-brand-teal dark:hover:text-white transition-colors">Know More <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white dark:bg-brand-darkCard p-8 rounded-xl shadow-soft hover:-translate-y-2 transition-transform duration-300 border border-transparent hover:border-brand-gold group reveal" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 bg-brand-beige dark:bg-brand-dark rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
+                        <i class="fa-solid fa-map text-3xl text-brand-teal dark:text-brand-gold group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-brand-teal dark:text-white mb-3">Independent Plots & Township</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6 line-clamp-3">Secure, legally clear residential and commercial plots in upcoming areas of Santhal Pargana for high ROI.</p>
+                    <a href="#contact" class="text-brand-gold font-semibold hover:text-brand-teal dark:hover:text-white transition-colors">Know More <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-white dark:bg-brand-darkCard p-8 rounded-xl shadow-soft hover:-translate-y-2 transition-transform duration-300 border border-transparent hover:border-brand-gold group reveal" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 bg-brand-beige dark:bg-brand-dark rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
+                        <i class="fa-solid fa-helmet-safety text-3xl text-brand-teal dark:text-brand-gold group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-brand-teal dark:text-white mb-3">Turnkey Construction</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6 line-clamp-3">End-to-end project management. You dream it, we build it. From blueprint to final handover with strict quality checks.</p>
+                    <a href="#contact" class="text-brand-gold font-semibold hover:text-brand-teal dark:hover:text-white transition-colors">Know More <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+                <!-- Service 4 -->
+                <div class="bg-white dark:bg-brand-darkCard p-8 rounded-xl shadow-soft hover:-translate-y-2 transition-transform duration-300 border border-transparent hover:border-brand-gold group reveal">
+                    <div class="w-16 h-16 bg-brand-beige dark:bg-brand-dark rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
+                        <i class="fa-solid fa-store text-3xl text-brand-teal dark:text-brand-gold group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-brand-teal dark:text-white mb-3">Commercial Spaces</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6 line-clamp-3">Strategic retail spaces and modern offices designed to boost your business visibility in the heart of the city.</p>
+                    <a href="#contact" class="text-brand-gold font-semibold hover:text-brand-teal dark:hover:text-white transition-colors">Know More <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+                <!-- Service 5 -->
+                <div class="bg-white dark:bg-brand-darkCard p-8 rounded-xl shadow-soft hover:-translate-y-2 transition-transform duration-300 border border-transparent hover:border-brand-gold group reveal" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 bg-brand-beige dark:bg-brand-dark rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
+                        <i class="fa-solid fa-couch text-3xl text-brand-teal dark:text-brand-gold group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-brand-teal dark:text-white mb-3">Interior Design</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6 line-clamp-3">Bespoke interior solutions that reflect your personality, combining aesthetics with superior functionality.</p>
+                    <a href="#contact" class="text-brand-gold font-semibold hover:text-brand-teal dark:hover:text-white transition-colors">Know More <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+                <!-- Service 6 -->
+                <div class="bg-white dark:bg-brand-darkCard p-8 rounded-xl shadow-soft hover:-translate-y-2 transition-transform duration-300 border border-transparent hover:border-brand-gold group reveal" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 bg-brand-beige dark:bg-brand-dark rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold transition-colors">
+                        <i class="fa-solid fa-screwdriver-wrench text-3xl text-brand-teal dark:text-brand-gold group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-bold text-brand-teal dark:text-white mb-3">Property Renovation</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6 line-clamp-3">Upgrade and modernize your existing properties to increase value, comfort, and structural integrity.</p>
+                    <a href="#contact" class="text-brand-gold font-semibold hover:text-brand-teal dark:hover:text-white transition-colors">Know More <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Featured Projects -->
+    <section id="projects" class="py-24 bg-white dark:bg-brand-darkCard transition-colors">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
+                <div class="max-w-2xl">
+                    <h4 class="text-brand-gold font-semibold tracking-wider uppercase mb-2">Portfolio</h4>
+                    <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-teal dark:text-white">Featured Projects</h2>
+                </div>
+                <a href="#contact" class="hidden md:inline-flex items-center gap-2 text-brand-teal dark:text-brand-gold font-semibold hover:underline mt-4 md:mt-0">View All Projects <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-brand-beige dark:bg-brand-dark rounded-2xl overflow-hidden shadow-lg group reveal">
+                    <div class="relative h-64 img-zoom-container">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AKR Residency" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Ready to Move</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-brand-gold text-sm font-semibold mb-1"><i class="fa-solid fa-location-dot mr-1"></i> B.Deoghar, Near Baba Mandir</div>
+                        <h3 class="text-2xl font-heading font-bold text-brand-teal dark:text-white mb-2">AKR Heritage Heights</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 border-b border-gray-200 dark:border-gray-700 pb-4">3 & 4 BHK Luxury Apartments</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-xs text-gray-500 dark:text-gray-400">Starting from</p>
+                                <p class="font-bold text-lg text-brand-teal dark:text-white">₹ 65 Lakhs</p>
+                            </div>
+                            <button onclick="openModal('AKR Heritage Heights')" class="bg-brand-teal text-white hover:bg-brand-gold dark:bg-brand-gold dark:hover:bg-white dark:hover:text-brand-dark px-4 py-2 rounded-lg text-sm font-semibold transition-colors">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-brand-beige dark:bg-brand-dark rounded-2xl overflow-hidden shadow-lg group reveal" style="transition-delay: 100ms;">
+                    <div class="relative h-64 img-zoom-container">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AKR Villas" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-brand-gold text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Under Construction</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-brand-gold text-sm font-semibold mb-1"><i class="fa-solid fa-location-dot mr-1"></i> Dumka Road, Deoghar</div>
+                        <h3 class="text-2xl font-heading font-bold text-brand-teal dark:text-white mb-2">AKR Green Villas</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 border-b border-gray-200 dark:border-gray-700 pb-4">Premium Independent Duplex Villas</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-xs text-gray-500 dark:text-gray-400">Starting from</p>
+                                <p class="font-bold text-lg text-brand-teal dark:text-white">₹ 1.2 Cr</p>
+                            </div>
+                            <button onclick="openModal('AKR Green Villas')" class="bg-brand-teal text-white hover:bg-brand-gold dark:bg-brand-gold dark:hover:bg-white dark:hover:text-brand-dark px-4 py-2 rounded-lg text-sm font-semibold transition-colors">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-brand-beige dark:bg-brand-dark rounded-2xl overflow-hidden shadow-lg group reveal" style="transition-delay: 200ms;">
+                    <div class="relative h-64 img-zoom-container">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Commercial" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">Upcoming</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-brand-gold text-sm font-semibold mb-1"><i class="fa-solid fa-location-dot mr-1"></i> Tower Chowk, Deoghar</div>
+                        <h3 class="text-2xl font-heading font-bold text-brand-teal dark:text-white mb-2">AKR Business Park</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 border-b border-gray-200 dark:border-gray-700 pb-4">Retail Shops & Office Spaces</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-xs text-gray-500 dark:text-gray-400">Starting from</p>
+                                <p class="font-bold text-lg text-brand-teal dark:text-white">₹ 40 Lakhs</p>
+                            </div>
+                            <button onclick="openModal('AKR Business Park')" class="bg-brand-teal text-white hover:bg-brand-gold dark:bg-brand-gold dark:hover:bg-white dark:hover:text-brand-dark px-4 py-2 rounded-lg text-sm font-semibold transition-colors">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Properties for Sale (Filterable) -->
+    <section id="properties" class="py-24 bg-brand-beige dark:bg-brand-dark transition-colors">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="text-center mb-12 reveal">
+                <h4 class="text-brand-gold font-semibold tracking-wider uppercase mb-2">Invest in Jharkhand</h4>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-teal dark:text-white mb-8">Properties For Sale</h2>
                 
-                const updateCount = () => {
-                    if (count < target) {
-                        count++;
-                        counter.innerText = count;
-                        setTimeout(updateCount, speed);
-                    } else {
-                        counter.innerText = target + (target > 100 ? '+' : '');
-                    }
-                };
-                updateCount();
-                counterObserver.unobserve(counter);
+                <!-- Filters -->
+                <div class="flex flex-wrap justify-center gap-3 md:gap-4">
+                    <button class="filter-btn active px-6 py-2 rounded-full border-2 border-brand-teal text-brand-teal dark:border-gray-600 dark:text-gray-300 font-semibold transition-colors" data-filter="all">All</button>
+                    <button class="filter-btn px-6 py-2 rounded-full border-2 border-brand-teal text-brand-teal dark:border-gray-600 dark:text-gray-300 font-semibold hover:bg-brand-gold hover:text-white hover:border-brand-gold transition-colors" data-filter="residential">Residential</button>
+                    <button class="filter-btn px-6 py-2 rounded-full border-2 border-brand-teal text-brand-teal dark:border-gray-600 dark:text-gray-300 font-semibold hover:bg-brand-gold hover:text-white hover:border-brand-gold transition-colors" data-filter="plots">Plots</button>
+                    <button class="filter-btn px-6 py-2 rounded-full border-2 border-brand-teal text-brand-teal dark:border-gray-600 dark:text-gray-300 font-semibold hover:bg-brand-gold hover:text-white hover:border-brand-gold transition-colors" data-filter="commercial">Commercial</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="property-grid">
+                <!-- Prop 1 -->
+                <div class="property-card bg-white dark:bg-brand-darkCard rounded-xl shadow-md overflow-hidden reveal" data-category="residential">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="House" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-1 rounded">Residential</span>
+                            <span class="font-bold text-brand-teal dark:text-brand-gold">₹ 55 L</span>
+                        </div>
+                        <h4 class="font-bold text-lg mb-1 dark:text-white">Modern 3BHK Flat</h4>
+                        <p class="text-sm text-gray-500 dark:text-gray-400 mb-3"><i class="fa-solid fa-location-dot mr-1"></i> Castairs Town, Deoghar</p>
+                        <div class="flex justify-between text-sm text-gray-600 dark:text-gray-300 mb-4 border-t border-gray-100 dark:border-gray-700 pt-3">
+                            <span><i class="fa-solid fa-bed text-brand-gold"></i> 3 Beds</span>
+                            <span><i class="fa-solid fa-bath text-brand-gold"></i> 2 Baths</span>
+                            <span><i class="fa-solid fa-vector-square text-brand-gold"></i> 1400 sqft</span>
+                        </div>
+                        <a href="#contact" class="block w-full text-center bg-gray-100 dark:bg-gray-800 hover:bg-brand-teal hover:text-white dark:hover:bg-brand-gold text-brand-teal dark:text-white py-2 rounded font-semibold transition-colors">Enquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Prop 2 -->
+                <div class="property-card bg-white dark:bg-brand-darkCard rounded-xl shadow-md overflow-hidden reveal" data-category="plots">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Plot" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="bg-green-100 text-green-800 text-xs font-semibold px-2 py-1 rounded">Plots</span>
+                            <span class="font-bold text-brand-teal dark:text-brand-gold">₹ 25 L</span>
+                        </div>
+                        <h4 class="font-bold text-lg mb-1 dark:text-white">Highway Facing Plot</h4>
+                        <p class="text-sm text-gray-500 dark:text-gray-400 mb-3"><i class="fa-solid fa-location-dot mr-1"></i> Jasidih Bypass, Deoghar</p>
+                        <div class="flex justify-between text-sm text-gray-600 dark:text-gray-300 mb-4 border-t border-gray-100 dark:border-gray-700 pt-3">
+                            <span><i class="fa-solid fa-compass text-brand-gold"></i> East Facing</span>
+                            <span><i class="fa-solid fa-vector-square text-brand-gold"></i> 2000 sqft</span>
+                        </div>
+                        <a href="#contact" class="block w-full text-center bg-gray-100 dark:bg-gray-800 hover:bg-brand-teal hover:text-white dark:hover:bg-brand-gold text-brand-teal dark:text-white py-2 rounded font-semibold transition-colors">Enquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Prop 3 -->
+                <div class="property-card bg-white dark:bg-brand-darkCard rounded-xl shadow-md overflow-hidden reveal" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Office" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2 py-1 rounded">Commercial</span>
+                            <span class="font-bold text-brand-teal dark:text-brand-gold">₹ 85 L</span>
+                        </div>
+                        <h4 class="font-bold text-lg mb-1 dark:text-white">Premium Shop Space</h4>
+                        <p class="text-sm text-gray-500 dark:text-gray-400 mb-3"><i class="fa-solid fa-location-dot mr-1"></i> VIP Chowk, Deoghar</p>
+                        <div class="flex justify-between text-sm text-gray-600 dark:text-gray-300 mb-4 border-t border-gray-100 dark:border-gray-700 pt-3">
+                            <span><i class="fa-solid fa-shop text-brand-gold"></i> Ground Floor</span>
+                            <span><i class="fa-solid fa-vector-square text-brand-gold"></i> 800 sqft</span>
+                        </div>
+                        <a href="#contact" class="block w-full text-center bg-gray-100 dark:bg-gray-800 hover:bg-brand-teal hover:text-white dark:hover:bg-brand-gold text-brand-teal dark:text-white py-2 rounded font-semibold transition-colors">Enquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Prop 4 -->
+                <div class="property-card bg-white dark:bg-brand-darkCard rounded-xl shadow-md overflow-hidden reveal" data-category="residential">
+                    <img src="https://images.unsplash.com/photo-1512915922686-57c11dde9b6b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Villa" class="w-full h-48 object-cover">
+                    <div class="p-5">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-1 rounded">Residential</span>
+                            <span class="font-bold text-brand-teal dark:text-brand-gold">₹ 95 L</span>
+                        </div>
+                        <h4 class="font-bold text-lg mb-1 dark:text-white">Luxury 4BHK Duplex</h4>
+                        <p class="text-sm text-gray-500 dark:text-gray-400 mb-3"><i class="fa-solid fa-location-dot mr-1"></i> Rikhia Road, Deoghar</p>
+                        <div class="flex justify-between text-sm text-gray-600 dark:text-gray-300 mb-4 border-t border-gray-100 dark:border-gray-700 pt-3">
+                            <span><i class="fa-solid fa-bed text-brand-gold"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-car text-brand-gold"></i> Parking</span>
+                            <span><i class="fa-solid fa-vector-square text-brand-gold"></i> 2200 sqft</span>
+                        </div>
+                        <a href="#contact" class="block w-full text-center bg-gray-100 dark:bg-gray-800 hover:bg-brand-teal hover:text-white dark:hover:bg-brand-gold text-brand-teal dark:text-white py-2 rounded font-semibold transition-colors">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Why Choose AKR Properties -->
+    <section class="py-20 bg-brand-teal text-white relative overflow-hidden">
+        <!-- Abstract shape background -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#D4A017 2px, transparent 2px); background-size: 30px 30px;"></div>
+        
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-heading font-bold mb-4">Why Choose AKR Properties?</h2>
+                <p class="text-teal-100 max-w-2xl mx-auto">Setting the benchmark for real estate development in Jharkhand with unmatched quality and trust.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
+                <div class="reveal" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-4 border border-white/20">
+                        <i class="fa-solid fa-file-signature text-2xl text-brand-gold"></i>
+                    </div>
+                    <h4 class="font-semibold text-sm md:text-base">RERA Approved<br>Projects</h4>
+                </div>
+                <div class="reveal" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-4 border border-white/20">
+                        <i class="fa-solid fa-clock text-2xl text-brand-gold"></i>
+                    </div>
+                    <h4 class="font-semibold text-sm md:text-base">100% On-Time<br>Delivery</h4>
+                </div>
+                <div class="reveal" style="transition-delay: 300ms;">
+                    <div class="w-16 h-16 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-4 border border-white/20">
+                        <i class="fa-solid fa-scale-balanced text-2xl text-brand-gold"></i>
+                    </div>
+                    <h4 class="font-semibold text-sm md:text-base">Transparent Pricing<br>& Clear Titles</h4>
+                </div>
+                <div class="reveal" style="transition-delay: 400ms;">
+                    <div class="w-16 h-16 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-4 border border-white/20">
+                        <i class="fa-solid fa-leaf text-2xl text-brand-gold"></i>
+                    </div>
+                    <h4 class="font-semibold text-sm md:text-base">Eco-Friendly<br>Construction</h4>
+                </div>
+                <div class="reveal col-span-2 md:col-span-1" style="transition-delay: 500ms;">
+                    <div class="w-16 h-16 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-4 border border-white/20">
+                        <i class="fa-solid fa-headset text-2xl text-brand-gold"></i>
+                    </div>
+                    <h4 class="font-semibold text-sm md:text-base">Lifetime Maintenance<br>Support</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Blog & Insights -->
+    <section id="blog" class="py-24 bg-white dark:bg-brand-darkCard transition-colors">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h4 class="text-brand-gold font-semibold tracking-wider uppercase mb-2">Our Articles</h4>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-teal dark:text-white mb-4">Real Estate Insights from Deoghar & Jharkhand</h2>
+                <p class="text-gray-600 dark:text-gray-400">Latest market trends, buying guides, construction tips, and investment opportunities in Deoghar, Dumka and Santhal Pargana.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Blog 1 -->
+                <article class="bg-brand-beige dark:bg-brand-dark rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 group reveal">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Deoghar Real Estate Boom" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-brand-teal text-white text-xs font-bold px-3 py-1 rounded">Market Trends</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between text-xs text-gray-500 dark:text-gray-400 mb-3">
+                            <span><i class="fa-regular fa-calendar mr-1"></i> Oct 15, 2025</span>
+                            <span><i class="fa-regular fa-clock mr-1"></i> 4 min read</span>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brand-teal dark:text-white mb-3 line-clamp-2 hover:text-brand-gold transition-colors">Deoghar Real Estate Boom 2026: Why Now is the Best Time to Invest</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">With massive infrastructure development, the airport expansion, and growing tourism, Deoghar is witnessing an unprecedented real estate boom. Discover why property investment here guarantees high returns.</p>
+                        <a href="#" class="inline-block text-brand-gold font-semibold text-sm hover:underline">Read Full Article <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog 2 -->
+                <article class="bg-brand-beige dark:bg-brand-dark rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 group reveal" style="transition-delay: 100ms;">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Buy property in Deoghar" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-brand-teal text-white text-xs font-bold px-3 py-1 rounded">Buying Guide</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between text-xs text-gray-500 dark:text-gray-400 mb-3">
+                            <span><i class="fa-regular fa-calendar mr-1"></i> Nov 02, 2025</span>
+                            <span><i class="fa-regular fa-clock mr-1"></i> 5 min read</span>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brand-teal dark:text-white mb-3 line-clamp-2 hover:text-brand-gold transition-colors">Top 5 Reasons to Buy Property in Deoghar & Nearby Areas</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">From spiritual significance to excellent connectivity and affordable living costs, explore the top five reasons families and investors are flocking to Deoghar and the Santhal Pargana region.</p>
+                        <a href="#" class="inline-block text-brand-gold font-semibold text-sm hover:underline">Read Full Article <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog 3 -->
+                <article class="bg-brand-beige dark:bg-brand-dark rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 group reveal hidden md:block" style="transition-delay: 200ms;">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Construction Tips" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-brand-teal text-white text-xs font-bold px-3 py-1 rounded">Tips & Tricks</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between text-xs text-gray-500 dark:text-gray-400 mb-3">
+                            <span><i class="fa-regular fa-calendar mr-1"></i> Nov 18, 2025</span>
+                            <span><i class="fa-regular fa-clock mr-1"></i> 6 min read</span>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brand-teal dark:text-white mb-3 line-clamp-2 hover:text-brand-gold transition-colors">Smart Construction Tips for Your Dream Home in Jharkhand</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">Planning to build a house? Learn essential construction tips tailored for Jharkhand's climate, from selecting the right materials to optimizing natural light and ensuring structural longevity.</p>
+                        <a href="#" class="inline-block text-brand-gold font-semibold text-sm hover:underline">Read Full Article <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog 4 -->
+                <article class="bg-brand-beige dark:bg-brand-dark rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 group reveal hidden lg:block" style="transition-delay: 300ms;">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1574362848149-11496d93a7c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="AKR Properties Projects" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-brand-teal text-white text-xs font-bold px-3 py-1 rounded">Company News</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between text-xs text-gray-500 dark:text-gray-400 mb-3">
+                            <span><i class="fa-regular fa-calendar mr-1"></i> Dec 05, 2025</span>
+                            <span><i class="fa-regular fa-clock mr-1"></i> 3 min read</span>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brand-teal dark:text-white mb-3 line-clamp-2 hover:text-brand-gold transition-colors">How AKR Properties is Transforming Deoghar with Premium Projects</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">Take a deep dive into our commitment to quality, transparency, and architectural excellence, and see how our latest projects are redefining the skyline of Deoghar city.</p>
+                        <a href="#" class="inline-block text-brand-gold font-semibold text-sm hover:underline">Read Full Article <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="text-center mt-12 reveal">
+                <a href="#" class="inline-block border-2 border-brand-teal text-brand-teal dark:border-brand-gold dark:text-brand-gold hover:bg-brand-teal hover:text-white dark:hover:bg-brand-gold dark:hover:text-white px-8 py-3 rounded-full font-semibold transition-colors">View All Blogs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Testimonials -->
+    <section class="py-24 bg-brand-beige dark:bg-brand-dark transition-colors border-t border-gray-200 dark:border-gray-800">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="text-center mb-16 reveal">
+                <h4 class="text-brand-gold font-semibold tracking-wider uppercase mb-2">Client Testimonials</h4>
+                <h2 class="text-3xl md:text-5xl font-heading font-bold text-brand-teal dark:text-white">What Our Families Say</h2>
+            </div>
+
+            <!-- CSS Flex Scroll for simple carousel effect -->
+            <div class="flex overflow-x-auto pb-8 gap-6 snap-x snap-mandatory hide-scroll-bar" style="scrollbar-width: none;">
+                <!-- T1 -->
+                <div class="min-w-[300px] md:min-w-[400px] bg-white dark:bg-brand-darkCard p-8 rounded-2xl shadow-sm snap-center border border-gray-100 dark:border-gray-800 relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-4xl text-brand-gold opacity-20"></i>
+                    <div class="flex text-brand-gold mb-4 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-gray-600 dark:text-gray-400 italic mb-6">"We bought our dream home in AKR Heritage Heights. The construction quality is top-notch, and they delivered exactly on the promised date. Highly trusted builders in Deoghar!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rajesh Kumar" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-brand-teal dark:text-white">Rajesh Kumar</h4>
+                            <p class="text-xs text-gray-500 dark:text-gray-400">Resident, Deoghar</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- T2 -->
+                <div class="min-w-[300px] md:min-w-[400px] bg-white dark:bg-brand-darkCard p-8 rounded-2xl shadow-sm snap-center border border-gray-100 dark:border-gray-800 relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-4xl text-brand-gold opacity-20"></i>
+                    <div class="flex text-brand-gold mb-4 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-gray-600 dark:text-gray-400 italic mb-6">"AKR Properties helped us find the perfect commercial plot in Dumka. Their process is 100% transparent. No hidden charges and complete paperwork support. Very professional."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya Singh" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-brand-teal dark:text-white">Priya Singh</h4>
+                            <p class="text-xs text-gray-500 dark:text-gray-400">Business Owner, Dumka</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- T3 -->
+                <div class="min-w-[300px] md:min-w-[400px] bg-white dark:bg-brand-darkCard p-8 rounded-2xl shadow-sm snap-center border border-gray-100 dark:border-gray-800 relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-4xl text-brand-gold opacity-20"></i>
+                    <div class="flex text-brand-gold mb-4 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                    <p class="text-gray-600 dark:text-gray-400 italic mb-6">"Got my ancestral home renovated by AKR team in Madhupur. They transformed it beautifully while keeping the core structure intact. Excellent interior work."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Amitabh Das" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-brand-teal dark:text-white">Amitabh Das</h4>
+                            <p class="text-xs text-gray-500 dark:text-gray-400">Homeowner, Madhupur</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- T4 -->
+                <div class="min-w-[300px] md:min-w-[400px] bg-white dark:bg-brand-darkCard p-8 rounded-2xl shadow-sm snap-center border border-gray-100 dark:border-gray-800 relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-4xl text-brand-gold opacity-20"></i>
+                    <div class="flex text-brand-gold mb-4 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-gray-600 dark:text-gray-400 italic mb-6">"Living outside India, investing in property back home was scary. AKR Properties made it seamless. Regular updates, video tours, and hassle-free registration. Thank you!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://randomuser.me/api/portraits/men/88.jpg" alt="Sanjay Mishra" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-brand-teal dark:text-white">Sanjay Mishra</h4>
+                            <p class="text-xs text-gray-500 dark:text-gray-400">NRI Investor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Swipe instruction for mobile -->
+            <p class="text-center text-sm text-gray-400 md:hidden mt-4"><i class="fa-solid fa-arrows-left-right mr-1"></i> Swipe to read more</p>
+        </div>
+    </section>
+
+    <!-- 10. Contact Us -->
+    <section id="contact" class="py-24 bg-white dark:bg-brand-darkCard transition-colors relative">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="flex flex-col lg:flex-row bg-brand-beige dark:bg-brand-dark rounded-3xl overflow-hidden shadow-2xl">
+                
+                <!-- Contact Form -->
+                <div class="lg:w-1/2 p-8 md:p-12">
+                    <h4 class="text-brand-gold font-semibold tracking-wider uppercase mb-2">Get in Touch</h4>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-teal dark:text-white mb-6">Book a Free Site Visit</h2>
+                    <p class="text-gray-600 dark:text-gray-400 mb-8">Fill out the form below and our real estate experts will get back to you within 24 hours.</p>
+
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Full Name *</label>
+                                <input type="text" required class="w-full px-4 py-3 rounded-lg bg-white dark:bg-brand-darkCard border border-gray-200 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-brand-gold dark:text-white transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Phone Number *</label>
+                                <input type="tel" required pattern="[0-9]{10}" placeholder="10-digit number" class="w-full px-4 py-3 rounded-lg bg-white dark:bg-brand-darkCard border border-gray-200 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-brand-gold dark:text-white transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg bg-white dark:bg-brand-darkCard border border-gray-200 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-brand-gold dark:text-white transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Interested In *</label>
+                            <select required class="w-full px-4 py-3 rounded-lg bg-white dark:bg-brand-darkCard border border-gray-200 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-brand-gold dark:text-white transition-all appearance-none">
+                                <option value="" disabled selected>Select an option</option>
+                                <option value="residential">Residential Apartments</option>
+                                <option value="villas">Independent Villas</option>
+                                <option value="plots">Plots & Land</option>
+                                <option value="commercial">Commercial Spaces</option>
+                                <option value="construction">Turnkey Construction</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Your Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-lg bg-white dark:bg-brand-darkCard border border-gray-200 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-brand-gold dark:text-white transition-all"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-teal hover:bg-brand-tealLight text-white dark:bg-brand-gold dark:hover:bg-brand-goldHover font-bold py-4 rounded-lg shadow-lg transition-colors flex justify-center items-center gap-2">
+                            Send Message <i class="fa-regular fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <!-- Success Message (Hidden) -->
+                    <div id="successMsg" class="hidden mt-6 bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded relative" role="alert">
+                        <strong class="font-bold">Success!</strong>
+                        <span class="block sm:inline"> Your inquiry has been sent. We'll contact you shortly.</span>
+                    </div>
+                </div>
+
+                <!-- Contact Info & Map -->
+                <div class="lg:w-1/2 bg-brand-teal text-white p-8 md:p-12 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-heading font-bold mb-8">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-location-dot text-brand-gold text-xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-brand-gold">Corporate Office</h5>
+                                    <p class="text-teal-100 mt-1 leading-relaxed">AKR Tower, Near Tower Chowk,<br>B.Deoghar, Jharkhand - 814112</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-phone text-brand-gold text-xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-brand-gold">Phone</h5>
+                                    <p class="text-teal-100 mt-1">+91 98765 43210 <br> +91 99887 76655</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-envelope text-brand-gold text-xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-brand-gold">Email</h5>
+                                    <p class="text-teal-100 mt-1">info@akrproperties.in <br> sales@akrproperties.in</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div class="mt-10 rounded-xl overflow-hidden h-48 bg-white/20 relative">
+                        <!-- Simple visual map representation -->
+                        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Map Location" class="w-full h-full object-cover opacity-60">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <a href="#" class="bg-brand-gold text-white px-4 py-2 rounded font-semibold text-sm shadow hover:bg-white hover:text-brand-gold transition-colors"><i class="fa-solid fa-map-location-dot mr-2"></i>View on Google Maps</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Footer -->
+    <footer class="bg-brand-teal dark:bg-black text-teal-100 pt-16 pb-8 border-t border-brand-tealLight dark:border-gray-900 transition-colors">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+                <!-- Brand -->
+                <div>
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <i class="fa-solid fa-city text-brand-gold text-3xl"></i>
+                        <span class="font-heading font-bold text-2xl tracking-wide text-white">AKR <span class="text-brand-gold">Properties</span></span>
+                    </a>
+                    <p class="mb-6 text-sm leading-relaxed">Premier real estate developers in Jharkhand, committed to building luxury homes, commercial spaces, and trust. Your dream, our blueprint.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-gold hover:text-white transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-gold hover:text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-gold hover:text-white transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-gold hover:text-white transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-heading font-bold text-lg mb-6 relative inline-block">Quick Links
+                        <span class="absolute -bottom-2 left-0 w-1/2 h-1 bg-brand-gold rounded"></span>
+                    </h4>
+                    <ul class="space-y-3">
+                        <li><a href="#about" class="hover:text-brand-gold transition-colors"><i class="fa-solid fa-angle-right text-xs mr-2"></i>About Us</a></li>
+                        <li><a href="#services" class="hover:text-brand-gold transition-colors"><i class="fa-solid fa-angle-right text-xs mr-2"></i>Our Services</a></li>
+                        <li><a href="#projects" class="hover:text-brand-gold transition-colors"><i class="fa-solid fa-angle-right text-xs mr-2"></i>Featured Projects</a></li>
+                        <li><a href="#blog" class="hover:text-brand-gold transition-colors"><i class="fa-solid fa-angle-right text-xs mr-2"></i>Blog & Insights</a></li>
+                        <li><a href="#contact" class="hover:text-brand-gold transition-colors"><i class="fa-solid fa-angle-right text-xs mr-2"></i>Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Projects -->
+                <div>
+                    <h4 class="text-white font-heading font-bold text-lg mb-6 relative inline-block">Top Locations
+                        <span class="absolute -bottom-2 left-0 w-1/2 h-1 bg-brand-gold rounded"></span>
+                    </h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="hover:text-brand-gold transition-colors"><i class="fa-solid fa-map-pin text-xs mr-2"></i>Properties in Deoghar</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition-colors"><i class="fa-solid fa-map-pin text-xs mr-2"></i>Properties in Dumka</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition-colors"><i class="fa-solid fa-map-pin text-xs mr-2"></i>Properties in Madhupur</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition-colors"><i class="fa-solid fa-map-pin text-xs mr-2"></i>Plots in Santhal Pargana</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition-colors"><i class="fa-solid fa-map-pin text-xs mr-2"></i>Commercial Spaces</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-white font-heading font-bold text-lg mb-6 relative inline-block">Newsletter
+                        <span class="absolute -bottom-2 left-0 w-1/2 h-1 bg-brand-gold rounded"></span>
+                    </h4>
+                    <p class="text-sm mb-4">Subscribe to our newsletter for the latest property updates and real estate insights in Jharkhand.</p>
+                    <form onsubmit="event.preventDefault(); alert('Subscribed successfully!');" class="flex flex-col gap-3">
+                        <input type="email" placeholder="Your Email Address" required class="px-4 py-2 w-full rounded bg-white/10 border border-white/20 text-white placeholder-teal-200 focus:outline-none focus:border-brand-gold">
+                        <button type="submit" class="bg-brand-gold hover:bg-brand-goldHover text-white font-bold py-2 rounded transition-colors w-full">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-teal-200/60 text-center md:text-left">
+                <p>Copyright &copy; 2026 AKR Properties. All Rights Reserved.</p>
+                <div class="mt-4 md:mt-0 space-x-4">
+                    <a href="#" class="hover:text-white">Privacy Policy</a>
+                    <a href="#" class="hover:text-white">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Elements -->
+    
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/919876543210" target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center text-3xl shadow-lg hover:bg-green-600 hover:scale-110 transition-all z-40" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-24 right-6 w-12 h-12 bg-brand-teal border border-brand-gold text-brand-gold rounded-full flex items-center justify-center text-xl shadow-lg hover:bg-brand-gold hover:text-white transition-all opacity-0 invisible z-40">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Modal for Project Details -->
+    <div id="projectModal" class="fixed inset-0 z-[60] flex items-center justify-center opacity-0 invisible transition-all duration-300">
+        <!-- Backdrop -->
+        <div class="absolute inset-0 bg-black/70 backdrop-blur-sm modal-backdrop"></div>
+        <!-- Content -->
+        <div class="bg-white dark:bg-brand-darkCard w-11/12 max-w-2xl rounded-2xl shadow-2xl relative z-10 p-6 md:p-8 transform scale-95 transition-transform duration-300" id="modalContent">
+            <button class="close-modal absolute top-4 right-4 text-gray-500 hover:text-red-500 dark:text-gray-400 text-2xl"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="text-2xl font-heading font-bold text-brand-teal dark:text-white mb-2" id="modalTitle">Project Title</h3>
+            <p class="text-brand-gold font-semibold mb-4 text-sm"><i class="fa-solid fa-location-dot mr-1"></i> Deoghar, Jharkhand</p>
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Project Image" class="w-full h-48 md:h-64 object-cover rounded-xl mb-4">
+            <p class="text-gray-600 dark:text-gray-300 mb-6 text-sm leading-relaxed">Detailed brochure and floor plans are available upon request. Register your interest now to get early bird offers and free site visitation facilities.</p>
+            <div class="flex gap-4">
+                <a href="#contact" class="close-modal bg-brand-gold text-white px-6 py-2 rounded-lg font-semibold hover:bg-brand-goldHover transition-colors text-center w-full">Enquire Now</a>
+                <button class="close-modal border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors text-center w-full">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Interactivity -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // --- Theme Toggling (Dark/Light Mode) ---
+            const themeToggleBtns = [document.getElementById('theme-toggle'), document.getElementById('theme-toggle-mobile')];
+            const themeIcons = [document.getElementById('theme-icon'), document.getElementById('theme-icon-mobile')];
+            const htmlElement = document.documentElement;
+            
+            // Check local storage or system preference
+            if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                htmlElement.classList.add('dark');
+                themeIcons.forEach(icon => { icon.classList.remove('fa-moon'); icon.classList.add('fa-sun'); });
             }
+
+            themeToggleBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    htmlElement.classList.toggle('dark');
+                    const isDark = htmlElement.classList.contains('dark');
+                    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+                    
+                    themeIcons.forEach(icon => {
+                        if (isDark) {
+                            icon.classList.remove('fa-moon'); icon.classList.add('fa-sun');
+                        } else {
+                            icon.classList.remove('fa-sun'); icon.classList.add('fa-moon');
+                        }
+                    });
+                });
+            });
+
+            // --- Header Scroll Effect ---
+            const navbar = document.getElementById('navbar');
+            const navTexts = document.querySelectorAll('.nav-text');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled-nav');
+                    // Change text colors for light mode when scrolled
+                    if(!htmlElement.classList.contains('dark')){
+                        navTexts.forEach(t => { t.classList.remove('text-white'); t.classList.add('text-brand-teal'); });
+                        navLinks.forEach(t => { t.classList.remove('text-white'); t.classList.add('text-gray-800'); });
+                        themeToggleBtns.forEach(btn => btn.classList.remove('text-white'));
+                        themeToggleBtns.forEach(btn => btn.classList.add('text-brand-teal'));
+                        document.getElementById('mobile-menu-btn').classList.remove('text-white');
+                        document.getElementById('mobile-menu-btn').classList.add('text-brand-teal');
+                    }
+                } else {
+                    navbar.classList.remove('scrolled-nav');
+                    navTexts.forEach(t => { t.classList.add('text-white'); t.classList.remove('text-brand-teal'); });
+                    navLinks.forEach(t => { t.classList.add('text-white'); t.classList.remove('text-gray-800'); });
+                    themeToggleBtns.forEach(btn => btn.classList.add('text-white'));
+                    themeToggleBtns.forEach(btn => btn.classList.remove('text-brand-teal'));
+                    document.getElementById('mobile-menu-btn').classList.add('text-white');
+                    document.getElementById('mobile-menu-btn').classList.remove('text-brand-teal');
+                }
+            });
+
+            // --- Mobile Menu ---
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const closeMenuBtn = document.getElementById('close-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function toggleMenu() {
+                mobileMenu.classList.toggle('translate-x-full');
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMenu);
+            closeMenuBtn.addEventListener('click', toggleMenu);
+            mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
+
+            // --- Scroll Animations (Intersection Observer) ---
+            const reveals = document.querySelectorAll('.reveal');
+            
+            const revealOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const revealOnScroll = new IntersectionObserver(function(entries, observer) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, revealOptions);
+
+            reveals.forEach(reveal => {
+                revealOnScroll.observe(reveal);
+            });
+
+            // --- Animated Counters ---
+            const counters = document.querySelectorAll('.counter');
+            let hasAnimated = false;
+
+            const counterObserver = new IntersectionObserver((entries) => {
+                const entry = entries[0];
+                if (entry.isIntersecting && !hasAnimated) {
+                    hasAnimated = true;
+                    counters.forEach(counter => {
+                        const target = +counter.getAttribute('data-target');
+                        const duration = 2000; // ms
+                        const increment = target / (duration / 16); // 60fps
+                        
+                        let current = 0;
+                        const updateCounter = () => {
+                            current += increment;
+                            if (current < target) {
+                                counter.innerText = Math.ceil(current);
+                                requestAnimationFrame(updateCounter);
+                            } else {
+                                counter.innerText = target;
+                            }
+                        };
+                        updateCounter();
+                    });
+                }
+            }, { threshold: 0.5 });
+            
+            const counterSection = document.getElementById('counters');
+            if(counterSection) counterObserver.observe(counterSection);
+
+            // --- Property Filtering ---
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const propertyCards = document.querySelectorAll('.property-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class
+                    filterBtns.forEach(b => b.classList.remove('active', 'bg-brand-gold', 'text-white'));
+                    // Add active class
+                    btn.classList.add('active');
+                    
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    propertyCards.forEach(card => {
+                        if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                            card.style.display = 'block';
+                            // Little trick to reset animation
+                            card.classList.remove('active');
+                            setTimeout(() => card.classList.add('active'), 50);
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // --- Contact Form Handling ---
+            const contactForm = document.getElementById('contactForm');
+            const successMsg = document.getElementById('successMsg');
+
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                // Mock API call delay
+                const btn = contactForm.querySelector('button[type="submit"]');
+                const originalText = btn.innerHTML;
+                btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+                
+                setTimeout(() => {
+                    contactForm.reset();
+                    btn.innerHTML = originalText;
+                    successMsg.classList.remove('hidden');
+                    setTimeout(() => successMsg.classList.add('hidden'), 5000);
+                }, 1500);
+            });
+
+            // --- Back to Top Button ---
+            const backToTopBtn = document.getElementById('backToTop');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 500) {
+                    backToTopBtn.classList.remove('opacity-0', 'invisible');
+                } else {
+                    backToTopBtn.classList.add('opacity-0', 'invisible');
+                }
+            });
+
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
         });
-    });
 
-    document.querySelectorAll('.counter').forEach(c => counterObserver.observe(c));
+        // --- Modal Logic (Global Scope) ---
+        const modal = document.getElementById('projectModal');
+        const modalContent = document.getElementById('modalContent');
+        const closeBtns = document.querySelectorAll('.close-modal');
+        const backdrops = document.querySelectorAll('.modal-backdrop');
 
-    // Form Submission
-    document.getElementById('contactForm').addEventListener('submit', function(e) {
-        e.preventDefault();
-        const btn = this.querySelector('button');
-        const originalText = btn.innerText;
-        btn.innerText = 'Sending...';
-        btn.disabled = true;
+        function openModal(title) {
+            document.getElementById('modalTitle').innerText = title;
+            modal.classList.remove('opacity-0', 'invisible');
+            setTimeout(() => {
+                modalContent.classList.remove('scale-95');
+                modalContent.classList.add('scale-100');
+            }, 10);
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling
+        }
 
-        setTimeout(() => {
-            alert('Thank you! Your enquiry has been received. Our team from Deoghar office will contact you shortly.');
-            btn.innerText = originalText;
-            btn.disabled = false;
-            this.reset();
-        }, 1500);
-    });
+        function closeModal() {
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('opacity-0', 'invisible');
+                document.body.style.overflow = '';
+            }, 300);
+        }
 
-    // Back to top
-    document.getElementById('backToTop').addEventListener('click', () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-</script>
+        closeBtns.forEach(btn => btn.addEventListener('click', closeModal));
+        backdrops.forEach(bd => bd.addEventListener('click', closeModal));
+    </script>
 </body>
 </html>
